@@ -40,7 +40,8 @@ SDF Triangle
 - [sdTriangle](#sdtriangleequilateral)
 
 SDF Polygon
-- TBA
+- [sdPolygon4](#sdpolygon4)
+- [sdPolygon8](#sdpolygon8)
 
 SDF Operators
 - TBA
@@ -235,3 +236,14 @@ This is the same as subtracting a constant from the vector length node
 [⬆️](#nodegroup-previews)
 
 ![triangleequilateral](https://user-images.githubusercontent.com/830253/163722249-1403665e-736f-4b94-9876-39e8371bc21f.jpg)
+
+# SDF Polygon
+## sdPolygon4
+[⬆️](#nodegroup-previews)
+
+![polygon4](https://user-images.githubusercontent.com/830253/163722564-85c0d35d-35be-4d86-a2be-a5f0b7f1f184.jpg)
+
+## sdPolygon8
+[⬆️](#nodegroup-previews)
+
+![polygon8](https://user-images.githubusercontent.com/830253/163722566-450db622-3146-40ba-89ea-835fa52a9210.jpg)
