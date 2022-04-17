@@ -1,6 +1,6 @@
 # Nodegroup Previews
 
-SDF Primitves
+[SDF Primitves](#sdf-primitives)
 - [sdArc](#sdarc)
 - [sdBezier](#sdbezier)
 - [sdBox](#sdbox)
@@ -34,12 +34,12 @@ SDF Primitves
 - [sdStairs](#sdstairs)
 - [sdUnevenCapsule](#sdunevencapsule)
 
-SDF Triangle
+[SDF Triangle](#sdf-triangle)
 - [sdTriangle](#sdtriangle)
 - [sdTriangleIsoceles](#sdtriangleisoceles)
 - [sdTriangle](#sdtriangleequilateral)
 
-SDF Polygon
+[SDF Polygon](#sdf-polygon)
 - [sdPolygon4](#sdpolygon4)
 - [sdPolygon8](#sdpolygon8)
 
