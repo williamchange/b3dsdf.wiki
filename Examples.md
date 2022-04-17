@@ -9,6 +9,8 @@ SDF Primitves
 - [sdCutDisk](#sdcutdisk)
 - [sdEgg](#sdegg)
 - [sdHeart](#sdheart)
+- [sdHexagon](#sdhexagon)
+- [sdHexagram](#sdhexagram)
 - [sdHorseshoe](#sdhorseshoe)
 - [sdUnevenCapsule](#sdunevencapsule)
 
@@ -70,6 +72,16 @@ This is the same as subtracting a constant from the vector length node
 [⬆️](#nodegroup-previews)
 
 ![heart](https://user-images.githubusercontent.com/830253/163709735-9c0d6483-dd0f-4e2e-b038-272bc170dbe2.jpg)
+
+## sdHexagon
+[⬆️](#nodegroup-previews)
+
+![hexagon](https://user-images.githubusercontent.com/830253/163712366-1a7f66b4-85f2-4475-8b0e-18b6606e32b7.jpg)
+
+## sdHexagram
+[⬆️](#nodegroup-previews)
+
+![hexagram](https://user-images.githubusercontent.com/830253/163712357-670162f6-8b55-43e4-8db1-ec8f1a7b3091.jpg)
 
 ## sdHorseshoe
 [⬆️](#nodegroup-previews)
