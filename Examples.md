@@ -12,6 +12,10 @@ SDF Primitves
 - [sdHexagon](#sdhexagon)
 - [sdHexagram](#sdhexagram)
 - [sdHorseshoe](#sdhorseshoe)
+- [sdMoon](#sdmoon)
+- [sdOctogon](#sdoctogon)
+- [sdParabola](#sdparabola)
+- [sdParabolaSegment](#sdparabolasegment)
 - [sdUnevenCapsule](#sdunevencapsule)
 
 SDF Triangle
@@ -86,7 +90,27 @@ This is the same as subtracting a constant from the vector length node
 ## sdHorseshoe
 [⬆️](#nodegroup-previews)
 
-![Artboard](https://user-images.githubusercontent.com/830253/163711407-a28f1132-dbb0-437d-8c66-5199c6106412.jpg)
+![horseshoe](https://user-images.githubusercontent.com/830253/163711407-a28f1132-dbb0-437d-8c66-5199c6106412.jpg)
+
+## sdMoon
+[⬆️](#nodegroup-previews)
+
+![moon](https://user-images.githubusercontent.com/830253/163712670-1236be86-5f71-43fb-83cd-4bf1e41e4d90.jpg)
+
+## sdOctogon
+[⬆️](#nodegroup-previews)
+
+![octogon](https://user-images.githubusercontent.com/830253/163712673-dbf55578-d26b-4d54-8f6a-81562a4ecd4c.jpg)
+
+## sdParabola
+[⬆️](#nodegroup-previews)
+
+![parabola](https://user-images.githubusercontent.com/830253/163712678-659c6f6e-b90a-4fe4-ae38-046e04a91be5.jpg)
+
+## sdParabolaSegment
+[⬆️](#nodegroup-previews)
+
+![parabolasegment](https://user-images.githubusercontent.com/830253/163712682-b8e64ae7-25dc-4854-8e28-a399633450fe.jpg)
 
 ## sdUnevenCapsule
 [⬆️](#nodegroup-previews) Adapted from [sdUnevenCapsuleY](https://www.shadertoy.com/view/4lcBWn)
