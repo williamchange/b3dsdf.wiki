@@ -17,6 +17,7 @@ SDF Primitves
 - [sdParabola](#sdparabola)
 - [sdParabolaSegment](#sdparabolasegment)
 - [sdSquareStairs](#sdsquarestairs)
+- [sdStairs](#sdstairs)
 - [sdUnevenCapsule](#sdunevencapsule)
 
 SDF Triangle
@@ -117,6 +118,11 @@ This is the same as subtracting a constant from the vector length node
 [⬆️](#nodegroup-previews)
 
 ![squarestairs](https://user-images.githubusercontent.com/830253/163715105-7ba14801-4cbe-43fa-9c14-349f12289f85.jpg)
+
+## sdStairs
+[⬆️](#nodegroup-previews)
+
+![stairs](https://user-images.githubusercontent.com/830253/163720896-ef685f36-d848-4858-8462-3e15f14404e1.jpg)
 
 ## sdUnevenCapsule
 [⬆️](#nodegroup-previews) Adapted from [sdUnevenCapsuleY](https://www.shadertoy.com/view/4lcBWn)
