@@ -7,6 +7,7 @@ SDF Primitves
 - [sdCircle](#sdcircle)
 - [sdCross](#sdcross)
 - [sdCutDisk](#sdcutdisk)
+- [sdUnevenCapsule](#sdunevencapsule)
 
 SDF Triangle
 - TBA
@@ -57,5 +58,9 @@ This is the same as subtracting a constant from the vector length node
 
 ![cutdisk](https://user-images.githubusercontent.com/830253/163707696-a006e854-6f48-4268-aab7-d24553c53bb2.jpg)
 
+## sdUnevenCapsule
+[⬆️](#nodegroup-previews) Adapted from [sdUnevenCapsuleY](https://www.shadertoy.com/view/4lcBWn)
+
+![unevencapsule](https://user-images.githubusercontent.com/830253/163709514-c97584e1-0092-4189-a473-109b19908b51.jpg)
 
 
