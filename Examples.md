@@ -9,6 +9,7 @@ SDF Primitves
 - [sdCutDisk](#sdcutdisk)
 - [sdEgg](#sdegg)
 - [sdHeart](#sdheart)
+- [sdHorseshoe](#sdhorseshoe)
 - [sdUnevenCapsule](#sdunevencapsule)
 
 SDF Triangle
@@ -69,6 +70,11 @@ This is the same as subtracting a constant from the vector length node
 [⬆️](#nodegroup-previews)
 
 ![heart](https://user-images.githubusercontent.com/830253/163709735-9c0d6483-dd0f-4e2e-b038-272bc170dbe2.jpg)
+
+## sdHorseshoe
+[⬆️](#nodegroup-previews)
+
+![Artboard](https://user-images.githubusercontent.com/830253/163711407-a28f1132-dbb0-437d-8c66-5199c6106412.jpg)
 
 ## sdUnevenCapsule
 [⬆️](#nodegroup-previews) Adapted from [sdUnevenCapsuleY](https://www.shadertoy.com/view/4lcBWn)
