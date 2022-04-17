@@ -35,7 +35,9 @@ SDF Primitves
 - [sdUnevenCapsule](#sdunevencapsule)
 
 SDF Triangle
-- TBA
+- [sdTriangle](#sdtriangle)
+- [sdTriangleIsoceles](#sdtriangleisoceles)
+- [sdTriangle](#sdtriangleequilateral)
 
 SDF Polygon
 - TBA
@@ -51,6 +53,8 @@ Vector Operators
 
 Misc
 - TBA
+
+# SDF Primitves
 
 ## sdArc
 [⬆️](#nodegroup-previews)
@@ -212,3 +216,22 @@ This is the same as subtracting a constant from the vector length node
 [⬆️](#nodegroup-previews) Adapted from [sdUnevenCapsuleY](https://www.shadertoy.com/view/4lcBWn)
 
 ![unevencapsule](https://user-images.githubusercontent.com/830253/163709514-c97584e1-0092-4189-a473-109b19908b51.jpg)
+
+# SDF Triangle
+
+## sdTriangle
+[⬆️](#nodegroup-previews)
+
+![triangle](https://user-images.githubusercontent.com/830253/163722238-1392ab22-8f11-4aeb-92f5-40c792365f2d.jpg)
+
+
+## sdTriangleIsoceles
+[⬆️](#nodegroup-previews)
+
+![triangleisoceles](https://user-images.githubusercontent.com/830253/163722244-2457cf7b-35ad-4279-bc4c-cf8e15a99a5d.jpg)
+
+
+## sdTriangleEquilateral
+[⬆️](#nodegroup-previews)
+
+![triangleequilateral](https://user-images.githubusercontent.com/830253/163722249-1403665e-736f-4b94-9876-39e8371bc21f.jpg)
