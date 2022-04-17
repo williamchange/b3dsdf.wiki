@@ -16,6 +16,20 @@ SDF Primitves
 - [sdOctogon](#sdoctogon)
 - [sdParabola](#sdparabola)
 - [sdParabolaSegment](#sdparabolasegment)
+- [sdParallelogram](#sdparallelogram)
+- [sdPentagon](#sdpentagon)
+- [sdPie](#sdpie)
+- [sdQuad](#sdquad)
+- [sdRhombus](#sdrhombus)
+- [sdRoundedBox](#sdroundedbox)
+- [sdRoundedX](#sdroundedx)
+- [sdRoundedCross](#sdroundedcross)
+- [sdSegment](#sdsegment)
+- [sdStar](#sdstar)
+- [sdStar5](#sdstar5)
+- [sdTrapezoid](#sdtrapezoid)
+- [sdTunnel](#sdtunnel)
+- [sdVesica](#sdvesica)
 - [sdSquareStairs](#sdsquarestairs)
 - [sdStairs](#sdstairs)
 - [sdUnevenCapsule](#sdunevencapsule)
@@ -114,6 +128,76 @@ This is the same as subtracting a constant from the vector length node
 
 ![parabolasegment](https://user-images.githubusercontent.com/830253/163712682-b8e64ae7-25dc-4854-8e28-a399633450fe.jpg)
 
+## sdParallelogram
+[⬆️](#nodegroup-previews)
+
+![parallelogram](https://user-images.githubusercontent.com/830253/163721792-44d25d49-1719-4898-882d-3f3c2b7c8551.jpg)
+
+## sdPentagon
+[⬆️](#nodegroup-previews)
+
+![pentagon](https://user-images.githubusercontent.com/830253/163721801-6acee5b9-2342-4c18-a9cb-dd8f19f645c8.jpg)
+
+## sdPie
+[⬆️](#nodegroup-previews)
+
+![pie](https://user-images.githubusercontent.com/830253/163721842-891193f0-48e3-4b9b-938e-025c245465fb.jpg)
+
+## sdQuad
+[⬆️](#nodegroup-previews)
+
+![quad](https://user-images.githubusercontent.com/830253/163721847-4e4a5fc5-633e-4240-9a48-b0f5f0e4f806.jpg)
+
+## sdRhombus
+[⬆️](#nodegroup-previews)
+
+![rhombus](https://user-images.githubusercontent.com/830253/163721858-fe6af50f-5093-4817-a694-9e32faa00c43.jpg)
+
+## sdRoundedBox
+[⬆️](#nodegroup-previews)
+
+![roundedbox](https://user-images.githubusercontent.com/830253/163721868-f1c2d656-8ed9-40f0-8845-460fe1f0ea7f.jpg)
+
+## sdRoundedX
+[⬆️](#nodegroup-previews)
+
+![roundedx](https://user-images.githubusercontent.com/830253/163721873-fb226a49-a266-4f14-bc08-35973d77c059.jpg)
+
+## sdRoundedCross
+[⬆️](#nodegroup-previews)
+
+![roundedxross](https://user-images.githubusercontent.com/830253/163721880-6006a452-3762-460e-8c17-b8903e94803b.jpg)
+
+## sdSegment
+[⬆️](#nodegroup-previews)
+
+![segment](https://user-images.githubusercontent.com/830253/163721882-f8563b37-c289-4266-8a2c-93937d96dd55.jpg)
+
+## sdStar
+[⬆️](#nodegroup-previews)
+
+![star](https://user-images.githubusercontent.com/830253/163721885-aac59c5c-f11f-4940-86c4-656c7065c56d.jpg)
+
+## sdStar5
+[⬆️](#nodegroup-previews)
+
+![star5](https://user-images.githubusercontent.com/830253/163721888-bddc1df5-68ab-4543-9391-177be0ef3277.jpg)
+
+## sdTrapezoid
+[⬆️](#nodegroup-previews)
+
+![trapezoid](https://user-images.githubusercontent.com/830253/163721902-850b34db-32d2-4a48-93b0-6ec675789304.jpg)
+
+## sdTunnel
+[⬆️](#nodegroup-previews)
+
+![tunnel](https://user-images.githubusercontent.com/830253/163721894-728a7e64-7a81-423c-a1d3-dd2677de84c5.jpg)
+
+## sdVesica
+[⬆️](#nodegroup-previews)
+
+![vesica](https://user-images.githubusercontent.com/830253/163721893-454bfa51-2032-4e23-a824-5b042650e333.jpg)
+
 ## sdSquareStairs
 [⬆️](#nodegroup-previews)
 
@@ -128,5 +212,3 @@ This is the same as subtracting a constant from the vector length node
 [⬆️](#nodegroup-previews) Adapted from [sdUnevenCapsuleY](https://www.shadertoy.com/view/4lcBWn)
 
 ![unevencapsule](https://user-images.githubusercontent.com/830253/163709514-c97584e1-0092-4189-a473-109b19908b51.jpg)
-
-
