@@ -5,21 +5,26 @@ SDF Primitves
 - [sdBezier](#sdbezier)
 - [sdBox](#sdbox)
 - [sdCircle](#sdcircle)
-
-SDF Polygon
-- TBA
+- [sdCross](#sdcross)
+- [sdCutDisk](#sdcutdisk)
 
 SDF Triangle
+- TBA
+
+SDF Polygon
 - TBA
 
 SDF Operators
 - TBA
 
+UV Operators
+- TBA 
+
 Vector Operators
 - TBA
 
-UV Operators
-- TBA 
+Misc
+- TBA
 
 ## sdArc
 [⬆️](#nodegroup-previews)
@@ -41,5 +46,16 @@ UV Operators
 This is the same as subtracting a constant from the vector length node
 
 ![circle](https://user-images.githubusercontent.com/830253/163707205-1e1238b4-a15f-48b5-921b-eb6ad0662c0d.jpg)
+
+## sdCross
+[⬆️](#nodegroup-previews)
+
+![cross](https://user-images.githubusercontent.com/830253/163707585-48255e7c-d4e7-40df-8995-cb40ea7a1f86.jpg)
+
+## sdCutDisk
+[⬆️](#nodegroup-previews)
+
+![cutdisk](https://user-images.githubusercontent.com/830253/163707696-a006e854-6f48-4268-aab7-d24553c53bb2.jpg)
+
 
 
