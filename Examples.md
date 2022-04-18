@@ -37,7 +37,7 @@
 [SDF Triangle](#sdf-triangle)
 - [sdTriangle](#sdtriangle)
 - [sdTriangleIsoceles](#sdtriangleisoceles)
-- [sdTriangle](#sdtriangleequilateral)
+- [sdTriangleEequilateral](#sdtriangleequilateral)
 
 [SDF Polygon](#sdf-polygon)
 - [sdPolygon4](#sdpolygon4)
