@@ -9,6 +9,7 @@
 - [sdCross](#sdcross)
 - [sdCutDisk](#sdcutdisk)
 - [sdEgg](#sdegg)
+- [sdEllipse](#sdellipse)
 - [sdHeart](#sdheart)
 - [sdHexagon](#sdhexagon)
 - [sdHexagram](#sdhexagram)
@@ -98,6 +99,12 @@ This is the same as subtracting a constant from the vector length node
 [⬆️](#nodegroup-previews)
 
 ![egg](https://user-images.githubusercontent.com/830253/163709740-97cdaf07-f59e-41df-9423-677d003f0bb4.jpg)
+
+## sdEllipse
+[⬆️](#nodegroup-previews)
+Adapted from sdf_2d_ellipse from the D6464 Blender SDF nodes patch
+
+![ellipse](https://user-images.githubusercontent.com/830253/163754086-4d62dac1-4ca7-43a4-8827-338fd324454d.jpg)
 
 ## sdHeart
 [⬆️](#nodegroup-previews)
