@@ -47,6 +47,7 @@
 
 [SDF Operators](#sdf-operators)
 - [opOnion](#oponion)
+- [opRound](#opround)
 
 UV Operators
 - TBA 
