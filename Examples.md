@@ -211,7 +211,7 @@ This is the same as subtracting a constant from the vector length node
 ## sdStairs
 [⬆️](#nodegroup-previews)
 
-![stairs](https://user-images.githubusercontent.com/830253/163720896-ef685f36-d848-4858-8462-3e15f14404e1.jpg)
+![stairs](https://user-images.githubusercontent.com/830253/163738271-b752889f-4250-4ed8-aad7-76a1e3cc4397.jpg)
 
 ## sdUnevenCapsule
 [⬆️](#nodegroup-previews) Adapted from [sdUnevenCapsuleY](https://www.shadertoy.com/view/4lcBWn)
