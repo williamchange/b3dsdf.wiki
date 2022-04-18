@@ -3,6 +3,7 @@
 [SDF Primitves](#sdf-primitives)
 - [sdArc](#sdarc)
 - [sdBezier](#sdbezier)
+- [sdBlobbyCross](#sdblobbycross)
 - [sdBox](#sdbox)
 - [sdCircle](#sdcircle)
 - [sdCross](#sdcross)
@@ -66,6 +67,11 @@ Misc
 [⬆️](#nodegroup-previews)
 
 ![bezier](https://user-images.githubusercontent.com/830253/163706870-58d974a9-5e73-4557-b75b-2abb8139c227.jpg)
+
+## sdBlobbyCross
+[⬆️](#nodegroup-previews)
+
+![sdblobbycross](https://user-images.githubusercontent.com/830253/163738923-b84d01a5-90d7-45f3-9b0d-66cb6c1fae2d.jpg)
 
 ## sdBox
 [⬆️](#nodegroup-previews)
