@@ -45,8 +45,8 @@
 - [sdPolygon4](#sdpolygon4)
 - [sdPolygon8](#sdpolygon8)
 
-SDF Operators
-- TBA
+[SDF Operators](#sdf-operators)
+- [opOnion](#oponion)
 
 UV Operators
 - TBA 
@@ -260,3 +260,15 @@ Adapted from sdf_2d_ellipse from the D6464 Blender SDF nodes patch
 [⬆️](#nodegroup-previews)
 
 ![polygon8](https://user-images.githubusercontent.com/830253/163722566-450db622-3146-40ba-89ea-835fa52a9210.jpg)
+
+# SDF Operators
+
+## opOnion
+[⬆️](#nodegroup-previews)
+
+![onion](https://user-images.githubusercontent.com/830253/163755846-2bbb2adb-6e1f-4fff-bcad-715c7fbdee50.jpg)
+
+## opRound
+[⬆️](#nodegroup-previews)
+
+![round](https://user-images.githubusercontent.com/830253/163756144-81dda06a-96f2-4c73-a93c-dbd39cf2095d.jpg)
