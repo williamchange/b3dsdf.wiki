@@ -235,7 +235,7 @@ This is the same as subtracting a constant from the vector length node
 ## sdTriangleEquilateral
 [⬆️](#nodegroup-previews)
 
-![triangleequilateral](https://user-images.githubusercontent.com/830253/163722249-1403665e-736f-4b94-9876-39e8371bc21f.jpg)
+![triangleequilateral](https://user-images.githubusercontent.com/830253/163738128-597d9f92-4bd5-4d3f-ab00-c8d6bb10312f.jpg)
 
 # SDF Polygon
 ## sdPolygon4
