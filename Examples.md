@@ -56,8 +56,8 @@ UV Operators
 Vector Operators
 - TBA
 
-Misc
-- TBA
+[Misc](#misc)
+- [sdViewer](#sdviewer)
 
 # SDF Primitves
 
@@ -278,3 +278,11 @@ Adapted from [Ellipse - distance 2D II](https://www.shadertoy.com/view/4lsXDN) w
 [⬆️](#nodegroup-previews)
 
 ![round](https://user-images.githubusercontent.com/830253/163756144-81dda06a-96f2-4c73-a93c-dbd39cf2095d.jpg)
+
+# Misc
+## sdViewer
+[⬆️](#nodegroup-previews)
+Colorizes a distance field.
+
+![sdviewer](https://user-images.githubusercontent.com/830253/164009892-3db907d5-bd0e-4e5d-91a1-16571a2cbe64.jpg)
+
