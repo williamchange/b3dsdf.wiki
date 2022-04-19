@@ -10,6 +10,7 @@
 - [sdCutDisk](#sdcutdisk)
 - [sdEgg](#sdegg)
 - [sdEllipse](#sdellipse)
+- [sdEllipseNewton](#sdellipsenewton)
 - [sdHeart](#sdheart)
 - [sdHexagon](#sdhexagon)
 - [sdHexagram](#sdhexagram)
@@ -103,9 +104,13 @@ This is the same as subtracting a constant from the vector length node
 
 ## sdEllipse
 [⬆️](#nodegroup-previews)
-Adapted from sdf_2d_ellipse from the D6464 Blender SDF nodes patch
+Adapted from [Ellipse - SDF (trigless, 3 iter)](https://www.shadertoy.com/view/tt3yz7)
 
 ![ellipse](https://user-images.githubusercontent.com/830253/163754086-4d62dac1-4ca7-43a4-8827-338fd324454d.jpg)
+
+## sdEllipseNewton
+[⬆️](#nodegroup-previews)
+Adapted from [Ellipse - distance 2D II](https://www.shadertoy.com/view/4lsXDN) which uses the newton solver
 
 ## sdHeart
 [⬆️](#nodegroup-previews)
