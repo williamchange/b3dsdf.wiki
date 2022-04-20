@@ -1,5 +1,3 @@
-# Nodegroup Previews
-
 [SDF Primitves](#sdf-primitives)
 - [sdArc](#sdarc)
 - [sdBezier](#sdbezier)
@@ -50,10 +48,11 @@
 - [opOnion](#oponion)
 - [opRound](#opround)
 
-UV Operators
-- TBA 
+[UV Operators](#uv-operators)
+- [opUVGrid](#opuvgrid)
+- [opUVRandomRotate](#opuvrandomrotate)
 
-Vector Operators
+[Vector Operators](#vector-operators)
 - TBA
 
 [Misc](#misc)
@@ -244,12 +243,10 @@ Adapted from [Ellipse - distance 2D II](https://www.shadertoy.com/view/4lsXDN) w
 
 ![triangle](https://user-images.githubusercontent.com/830253/163722238-1392ab22-8f11-4aeb-92f5-40c792365f2d.jpg)
 
-
 ## sdTriangleIsoceles
 [⬆️](#nodegroup-previews)
 
 ![triangleisoceles](https://user-images.githubusercontent.com/830253/163722244-2457cf7b-35ad-4279-bc4c-cf8e15a99a5d.jpg)
-
 
 ## sdTriangleEquilateral
 [⬆️](#nodegroup-previews)
@@ -278,6 +275,19 @@ Adapted from [Ellipse - distance 2D II](https://www.shadertoy.com/view/4lsXDN) w
 [⬆️](#nodegroup-previews)
 
 ![round](https://user-images.githubusercontent.com/830253/163756144-81dda06a-96f2-4c73-a93c-dbd39cf2095d.jpg)
+
+# UV Operators
+## opUVGrid
+[⬆️](#nodegroup-previews)
+
+![uvgrid](https://user-images.githubusercontent.com/830253/164175452-ebe22d11-e69c-4e04-a1aa-2fe4d65edad1.png)
+![uvgridcellid](https://user-images.githubusercontent.com/830253/164175519-a9a712f8-2a6c-464c-8632-72245cb17bf3.png)
+
+## opUVRandomRotate
+[⬆️](#nodegroup-previews)
+![uvrandomrotate](https://user-images.githubusercontent.com/830253/164175859-dc4d8296-2504-4353-a024-d24250a8cb1b.png)
+
+# Vector Operators 
 
 # Misc
 ## sdViewer
