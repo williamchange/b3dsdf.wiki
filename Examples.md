@@ -1,5 +1,7 @@
 # Nodegroup Previews
 
+All of the following examples uses the object coordinates as the input vector (Texture Coordinates > Object) on a plane
+
 [SDF Primitves](#sdf-primitives)
 - [sdArc](#sdarc)
 - [sdBezier](#sdbezier)
@@ -51,6 +53,11 @@
 - [opOnion](#oponion)
 - [opRound](#opround)
 - [opHermitePulse](#ophermitepulse)
+- [opDivide](#opdivide)
+- [opPipe](#oppipe)
+- [opExclusionXOR](#opexclusionxor)
+- [opEngrave](#opEngrave)
+- [opGroove](#opGroove)
 
 [UV Operators](#uv-operators)
 - [opUVGrid](#opuvgrid)
@@ -292,7 +299,34 @@ Adapted from [Ellipse - distance 2D II](https://www.shadertoy.com/view/4lsXDN) w
 
 ![hermitepulse](https://user-images.githubusercontent.com/830253/165141922-342abb7e-6a9f-4b16-9d35-b37463053241.png)
 
+## opDivide
+[⬆️](#nodegroup-previews) Union with gap between SDFs
+
+![divide](https://user-images.githubusercontent.com/830253/165143934-24bcecbd-8e3e-4550-8da0-b3f35b911196.png)
+
+## opPipe
+[⬆️](#nodegroup-previews) produces a cylindrical pipe that runs along the intersection (see [fOpPipe](https://mercury.sexy/hg_sdf/) for more info)
+
+![pipe](https://user-images.githubusercontent.com/830253/165145324-e5c3c945-9f59-4676-823b-c4a6649d37b1.png)
+
+## opExclusionXOR
+[⬆️](#nodegroup-previews) Union with intersection removed
+
+![exclusionxor](https://user-images.githubusercontent.com/830253/165144220-2d8fac8d-275d-4592-aa1e-57c9823b654b.png)
+
+## opEngrave 
+[⬆️](#nodegroup-previews) intersection with V-shaped cut out (see [fOpEngrave](https://mercury.sexy/hg_sdf/) for more info)
+
+![engrave](https://user-images.githubusercontent.com/830253/165146577-eb4dd628-577d-4624-90bb-bc9b74e3817c.png)
+
+## opGroove
+[⬆️](#nodegroup-previews) intersection with groove cut out (see [fOpGroove](https://mercury.sexy/hg_sdf/) for more info)
+
+![groove1](https://user-images.githubusercontent.com/830253/165148853-5fa92bc5-d900-4e7b-886d-5eeb3adf725b.png)
+![groove2](https://user-images.githubusercontent.com/830253/165148862-dd846a7c-6bf9-4c6d-91cd-5585b4bf029b.png)
+
 # UV Operators
+
 ## opUVGrid
 [⬆️](#nodegroup-previews)
 
