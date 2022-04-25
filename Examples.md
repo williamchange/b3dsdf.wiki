@@ -275,6 +275,7 @@ Adapted from [Ellipse - distance 2D II](https://www.shadertoy.com/view/4lsXDN) w
 
 ## opRound
 [⬆️](#nodegroup-previews)
+This is the same as subtracting a constant from a SDF
 
 ![round](https://user-images.githubusercontent.com/830253/163756144-81dda06a-96f2-4c73-a93c-dbd39cf2095d.jpg)
 
