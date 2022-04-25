@@ -53,9 +53,10 @@
 [UV Operators](#uv-operators)
 - [opUVGrid](#opuvgrid)
 - [opUVRandomRotate](#opuvrandomrotate)
+- [opUVRandomFlip](#opuvrandomflip)
 
 [Vector Operators](#vector-operators)
-- TBA
+- [opPolar](#oppolar)
 
 [Misc](#misc)
 - [sdViewer](#sdviewer)
@@ -291,7 +292,18 @@ This is the same as subtracting a constant from a SDF
 
 ![uvrandomrotate](https://user-images.githubusercontent.com/830253/164175859-dc4d8296-2504-4353-a024-d24250a8cb1b.png)
 
-# Vector Operators 
+## opUVRandomFlip
+[⬆️](#nodegroup-previews)
+
+![uvrandomflip](https://user-images.githubusercontent.com/830253/165138869-8fc81a0e-a587-40a5-899c-b48d772e5157.png)
+
+# Vector Operators
+
+## opPolar
+[⬆️](#nodegroup-previews)
+![oppolar1](https://user-images.githubusercontent.com/830253/165139527-64322e23-566c-4b00-a82e-cdbd3ddf6a74.png)
+![oppolar2](https://user-images.githubusercontent.com/830253/165139731-8a1dfc8b-d871-44d8-941d-27ce63316d5e.png)
+![oppolar3](https://user-images.githubusercontent.com/830253/165140143-2327c236-16f2-4d00-9652-0fa30143eb23.png)
 
 # Misc
 ## sdViewer
