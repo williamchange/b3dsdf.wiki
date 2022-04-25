@@ -56,8 +56,10 @@ All of the following examples uses the object coordinates as the input vector (T
 - [opDivide](#opdivide)
 - [opPipe](#oppipe)
 - [opExclusionXOR](#opexclusionxor)
-- [opEngrave](#opEngrave)
-- [opGroove](#opGroove)
+- [opEngrave](#opengrave)
+- [opGroove](#opgroove)
+- [opTongue](#optongue)
+- [opUnion](#opunion)
 
 [UV Operators](#uv-operators)
 - [opUVGrid](#opuvgrid)
@@ -324,6 +326,16 @@ Adapted from [Ellipse - distance 2D II](https://www.shadertoy.com/view/4lsXDN) w
 
 ![groove1](https://user-images.githubusercontent.com/830253/165148853-5fa92bc5-d900-4e7b-886d-5eeb3adf725b.png)
 ![groove2](https://user-images.githubusercontent.com/830253/165148862-dd846a7c-6bf9-4c6d-91cd-5585b4bf029b.png)
+
+## opTongue
+[⬆️](#nodegroup-preview) intersection with tongue cut out (see [fOpTongue](https://mercury.sexy/hg_sdf/) for more info)
+
+![tongue](https://user-images.githubusercontent.com/830253/165149422-2b436b80-5b65-48ea-8d9e-6ef9bc307c44.png)
+
+## opUnion
+[⬆️](#nodegroup-preview)
+
+![union](https://user-images.githubusercontent.com/830253/165149954-1087eac1-ff61-4da4-98ec-d32ce2ab6c44.png)
 
 # UV Operators
 
