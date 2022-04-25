@@ -36,6 +36,7 @@
 - [sdSquareStairs](#sdsquarestairs)
 - [sdStairs](#sdstairs)
 - [sdUnevenCapsule](#sdunevencapsule)
+- [sdUnevenCapsuleY](#sdunevencapsuley)
 
 [SDF Triangle](#sdf-triangle)
 - [sdTriangle](#sdtriangle)
@@ -49,6 +50,7 @@
 [SDF Operators](#sdf-operators)
 - [opOnion](#oponion)
 - [opRound](#opround)
+- [opHermitePulse](#ophermitepulse)
 
 [UV Operators](#uv-operators)
 - [opUVGrid](#opuvgrid)
@@ -234,10 +236,16 @@ Adapted from [Ellipse - distance 2D II](https://www.shadertoy.com/view/4lsXDN) w
 
 ![stairs](https://user-images.githubusercontent.com/830253/163738271-b752889f-4250-4ed8-aad7-76a1e3cc4397.jpg)
 
-## sdUnevenCapsule
+## sdUnevenCapsuleY
 [⬆️](#nodegroup-previews) Adapted from [sdUnevenCapsuleY](https://www.shadertoy.com/view/4lcBWn)
 
-![unevencapsule](https://user-images.githubusercontent.com/830253/163709514-c97584e1-0092-4189-a473-109b19908b51.jpg)
+![unevencapsuley](https://user-images.githubusercontent.com/830253/163709514-c97584e1-0092-4189-a473-109b19908b51.jpg)
+
+## sdUnevenCapsule
+[⬆️](#nodegroup-previews) Adapted from [sdUnevenCapsule](https://www.shadertoy.com/view/4lcBWn)
+
+![unevencapsule](https://user-images.githubusercontent.com/830253/165140812-1bf1fd5d-c92f-400c-b83c-f2b8603931c7.png)
+
 
 # SDF Triangle
 
@@ -275,10 +283,14 @@ Adapted from [Ellipse - distance 2D II](https://www.shadertoy.com/view/4lsXDN) w
 ![onion](https://user-images.githubusercontent.com/830253/163755846-2bbb2adb-6e1f-4fff-bcad-715c7fbdee50.jpg)
 
 ## opRound
-[⬆️](#nodegroup-previews)
-This is the same as subtracting a constant from a SDF
+[⬆️](#nodegroup-previews) This is the same as subtracting a constant from a SDF
 
 ![round](https://user-images.githubusercontent.com/830253/163756144-81dda06a-96f2-4c73-a93c-dbd39cf2095d.jpg)
+
+## opHermitePulse
+[⬆️](#nodegroup-previews) Adapted from cubic_pulse (D6464)
+
+![hermitepulse](https://user-images.githubusercontent.com/830253/165141922-342abb7e-6a9f-4b16-9d35-b37463053241.png)
 
 # UV Operators
 ## opUVGrid
@@ -301,6 +313,7 @@ This is the same as subtracting a constant from a SDF
 
 ## opPolar
 [⬆️](#nodegroup-previews)
+
 ![oppolar1](https://user-images.githubusercontent.com/830253/165139527-64322e23-566c-4b00-a82e-cdbd3ddf6a74.png)
 ![oppolar2](https://user-images.githubusercontent.com/830253/165139731-8a1dfc8b-d871-44d8-941d-27ce63316d5e.png)
 ![oppolar3](https://user-images.githubusercontent.com/830253/165140143-2327c236-16f2-4d00-9652-0fa30143eb23.png)
