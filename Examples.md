@@ -4,6 +4,7 @@ All of the following examples uses the object coordinates as the input vector (T
 
 [SDF Primitves](#sdf-primitives)
 - [sdArc](#sdarc)
+- [sdArrow](#sdarrow)
 - [sdBezier](#sdbezier)
 - [sdBlobbyCross](#sdblobbycross)
 - [sdBox](#sdbox)
@@ -78,6 +79,11 @@ All of the following examples uses the object coordinates as the input vector (T
 [⬆️](#nodegroup-previews)
 
 ![arc](https://user-images.githubusercontent.com/830253/163706905-feda403f-4839-4c23-824c-3ae64fd6031f.jpg)
+
+## sdArrow
+[⬆️](#nodegroup-previews)
+
+![arrow](https://user-images.githubusercontent.com/830253/165599885-c144a3c0-2787-4227-989c-a312e38642fe.png)
 
 ## sdBezier
 [⬆️](#nodegroup-previews)
