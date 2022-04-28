@@ -15,6 +15,7 @@ All of the following examples uses the object coordinates as the input vector (T
 - [sdEllipse](#sdellipse)
 - [sdEllipseNewton](#sdellipsenewton)
 - [sdFlatJoint](#sdflatjoint)
+- [sdRoundJoint](#sdroundjoint)
 - [sdHeart](#sdheart)
 - [sdHexagon](#sdhexagon)
 - [sdHexagram](#sdhexagram)
@@ -137,6 +138,12 @@ Adapted from [Ellipse - distance 2D II](https://www.shadertoy.com/view/4lsXDN) w
 
 ![flatjoint1](https://user-images.githubusercontent.com/830253/165694070-111fd3ed-98f5-42ba-932c-0767762d63e7.png)
 ![flatjoint2](https://user-images.githubusercontent.com/830253/165694080-53bae100-acf1-4d21-a4ee-4301d4a74e89.png)
+
+## sdRoundJoint
+[⬆️](#nodegroup-previews)
+
+![roundjoint1](https://user-images.githubusercontent.com/830253/165694527-9c751b44-fe80-4b93-a7e2-341c5c90b6ba.png)
+![roundjoint2](https://user-images.githubusercontent.com/830253/165694533-93992097-be08-4653-b09f-093587bb9adf.png)
 
 ## sdHeart
 [⬆️](#nodegroup-previews)
