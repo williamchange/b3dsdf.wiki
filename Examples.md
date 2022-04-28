@@ -54,7 +54,7 @@ All of the following examples uses the object coordinates as the input vector (T
 
 [SDF Operators](#sdf-operators)
 - [opOnion](#oponion)
-- [opRound](#opround)
+- [opDilate](#opdilate)
 - [opHermitePulse](#ophermitepulse)
 - [opDivide](#opdivide)
 - [opPipe](#oppipe)
@@ -311,10 +311,10 @@ Adapted from [Ellipse - distance 2D II](https://www.shadertoy.com/view/4lsXDN) w
 
 ![onion](https://user-images.githubusercontent.com/830253/163755846-2bbb2adb-6e1f-4fff-bcad-715c7fbdee50.jpg)
 
-## opRound
+## opDilate
 [⬆️](#nodegroup-previews) This is the same as subtracting a constant from a SDF
 
-![round](https://user-images.githubusercontent.com/830253/163756144-81dda06a-96f2-4c73-a93c-dbd39cf2095d.jpg)
+![dilate](https://user-images.githubusercontent.com/830253/165695547-e4dac3a8-f94b-4812-b982-a2db748e304e.png)
 
 ## opHermitePulse
 [⬆️](#nodegroup-previews) Adapted from cubic_pulse (D6464)
