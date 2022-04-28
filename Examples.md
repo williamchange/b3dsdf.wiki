@@ -36,6 +36,7 @@ All of the following examples uses the object coordinates as the input vector (T
 - [sdStar](#sdstar)
 - [sdStar5](#sdstar5)
 - [sdTrapezoid](#sdtrapezoid)
+- [sdTrapezoidY](#sdtrapezoidy)
 - [sdTunnel](#sdtunnel)
 - [sdVesica](#sdvesica)
 - [sdSquareStairs](#sdsquarestairs)
@@ -243,7 +244,12 @@ Adapted from [Ellipse - distance 2D II](https://www.shadertoy.com/view/4lsXDN) w
 ## sdTrapezoid
 [⬆️](#nodegroup-previews)
 
-![trapezoid](https://user-images.githubusercontent.com/830253/163721902-850b34db-32d2-4a48-93b0-6ec675789304.jpg)
+![trapezoid](https://user-images.githubusercontent.com/830253/165707294-c109979e-d727-4041-a874-4e20ba5328b9.png)
+
+## sdTrapezoidY
+[⬆️](#nodegroup-previews)
+
+![trapezoidy](https://user-images.githubusercontent.com/830253/165707219-ff7529de-5946-4fbc-96c1-fd0d577ba5e9.png)
 
 ## sdTunnel
 [⬆️](#nodegroup-previews)
