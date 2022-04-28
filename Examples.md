@@ -14,6 +14,7 @@ All of the following examples uses the object coordinates as the input vector (T
 - [sdEgg](#sdegg)
 - [sdEllipse](#sdellipse)
 - [sdEllipseNewton](#sdellipsenewton)
+- [sdFlatJoint](#sdflatjoint)
 - [sdHeart](#sdheart)
 - [sdHexagon](#sdhexagon)
 - [sdHexagram](#sdhexagram)
@@ -130,6 +131,12 @@ Adapted from [Ellipse - SDF (trigless, 3 iter)](https://www.shadertoy.com/view/t
 ## sdEllipseNewton
 [⬆️](#nodegroup-previews)
 Adapted from [Ellipse - distance 2D II](https://www.shadertoy.com/view/4lsXDN) which uses the newton solver
+
+## sdFlatJoint
+[⬆️](#nodegroup-previews)
+
+![flatjoint1](https://user-images.githubusercontent.com/830253/165694070-111fd3ed-98f5-42ba-932c-0767762d63e7.png)
+![flatjoint2](https://user-images.githubusercontent.com/830253/165694080-53bae100-acf1-4d21-a4ee-4301d4a74e89.png)
 
 ## sdHeart
 [⬆️](#nodegroup-previews)
