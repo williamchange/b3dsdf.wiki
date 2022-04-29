@@ -9,6 +9,7 @@ All of the following examples uses the object coordinates as the input vector (T
 - [sdBlobbyCross](#sdblobbycross)
 - [sdBox](#sdbox)
 - [sdCircle](#sdcircle)
+- [sdCosine](#sdcosine)
 - [sdCross](#sdcross)
 - [sdCutDisk](#sdcutdisk)
 - [sdEgg](#sdegg)
@@ -108,6 +109,11 @@ All of the following examples uses the object coordinates as the input vector (T
 This is the same as subtracting a constant from the vector length node
 
 ![circle](https://user-images.githubusercontent.com/830253/163707205-1e1238b4-a15f-48b5-921b-eb6ad0662c0d.jpg)
+
+## sdCosine
+[⬆️](#nodegroup-previews)
+
+![cosine](https://user-images.githubusercontent.com/830253/165988800-4995ded1-0a96-4d48-b6e4-fb0eda2d2c5b.png)
 
 ## sdCross
 [⬆️](#nodegroup-previews)
