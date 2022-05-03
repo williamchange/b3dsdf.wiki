@@ -34,6 +34,10 @@ All of the following examples uses the object coordinates as the input vector (T
 - [sdRoundedX](#sdroundedx)
 - [sdRoundedCross](#sdroundedcross)
 - [sdSegment](#sdsegment)
+- [sdSpiral](#sdspiral)
+- [sdSpiralArcs](#sdspiralarcs)
+- [sdSpiralARound](#sdspiralaround)
+- [sdSpiralASquare](#sdspiralasquare)
 - [sdStar](#sdstar)
 - [sdStar5](#sdstar5)
 - [sdTrapezoid](#sdtrapezoid)
@@ -236,6 +240,26 @@ Adapted from [Ellipse - distance 2D II](https://www.shadertoy.com/view/4lsXDN) w
 [⬆️](#nodegroup-previews)
 
 ![segment](https://user-images.githubusercontent.com/830253/163721882-f8563b37-c289-4266-8a2c-93937d96dd55.jpg)
+
+## sdSpiral
+[⬆️](#nodegroup-previews)
+
+![spiral](https://user-images.githubusercontent.com/830253/166517100-32c24e7e-c465-4341-8d7c-e90797656738.png)
+
+## sdSpiralArcs
+[⬆️](#nodegroup-previews)
+
+![arcs](https://user-images.githubusercontent.com/830253/166517483-87d4703e-e95d-4f56-ad11-f2c761e7f0fe.png)
+
+## sdSpiralARound
+[⬆️](#nodegroup-previews) Archimede Spiral with round caps
+
+![saround](https://user-images.githubusercontent.com/830253/166517646-226fc3f7-e43f-4559-96d8-3b2fd7b68e70.png)
+
+## sdSpiralASquare
+[⬆️](#nodegroup-previews) Archimede Spiral with squared caps
+
+![sasquare](https://user-images.githubusercontent.com/830253/166517831-b00790fe-f028-41bf-b13f-e76febc89cb1.png)
 
 ## sdStar
 [⬆️](#nodegroup-previews)
