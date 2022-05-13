@@ -1,8 +1,8 @@
 # Nodegroup Previews
 
-All of the following examples uses the object coordinates as the input vector (Texture Coordinates > Object) on a plane
+All of the following examples uses the object coordinates as the input vector (Texture Coordinates > Object) on a plane, with the exception of 3D primitives which were raymarched with the UV sphere.
 
-[SDF Primitves](#sdf-primitives)
+[2D SDF Primitves](#2d-sdf-primitives)
 - [sdArc](#sdarc)
 - [sdArrow](#sdarrow)
 - [sdBezier](#sdbezier)
@@ -57,6 +57,10 @@ All of the following examples uses the object coordinates as the input vector (T
 [SDF Polygon](#sdf-polygon)
 - [sdPolygon4](#sdpolygon4)
 - [sdPolygon8](#sdpolygon8)
+
+[3D SDF Primitives](#3d-sdf-primitives)
+- [sdSphere](#sdsphere)
+- [sdBox3D](#sdbox3d)
 
 [SDF Operators](#sdf-operators)
 - [opOnion](#oponion)
@@ -340,6 +344,18 @@ Adapted from [Ellipse - distance 2D II](https://www.shadertoy.com/view/4lsXDN) w
 [⬆️](#nodegroup-previews)
 
 ![polygon8](https://user-images.githubusercontent.com/830253/163722566-450db622-3146-40ba-89ea-835fa52a9210.jpg)
+
+# 3D SDF Primitives
+
+## sdSphere
+[⬆️](#nodegroup-previews)
+
+![sphere](https://user-images.githubusercontent.com/830253/168381084-d645b333-b581-4669-913d-026c5f234426.png)
+
+## sdBox3D
+[⬆️](#nodegroup-previews)
+
+![box3d](https://user-images.githubusercontent.com/830253/168381096-ab3fe3c5-ebf5-4846-8f42-89f9dd885390.png)
 
 # SDF Operators
 
