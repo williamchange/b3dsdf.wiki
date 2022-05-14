@@ -58,6 +58,9 @@ All of the following examples uses the object coordinates as the input vector (T
 - [sdPolygon4](#sdpolygon4)
 - [sdPolygon8](#sdpolygon8)
 
+[Patterns](#patterns)
+- [sdRunes](#sdRunes)
+
 [3D SDF Primitives](#3d-sdf-primitives)
 - [sdSphere](#sdsphere)
 - [sdBox3D](#sdbox3d)
@@ -346,6 +349,21 @@ Adapted from [Ellipse - distance 2D II](https://www.shadertoy.com/view/4lsXDN) w
 
 ![polygon8](https://user-images.githubusercontent.com/830253/163722566-450db622-3146-40ba-89ea-835fa52a9210.jpg)
 
+# SDF Patterns
+
+## sdRunes
+[⬆️](#nodegroup-previews)
+makes a rune in the 0..1 uv space (Adapted from [Shadertoy](https://www.shadertoy.com/view/MsXSRn))
+
+![runes1](https://user-images.githubusercontent.com/830253/168308940-1dec08d2-46a3-473c-929d-cfcadf19079d.png)
+![runes2](https://user-images.githubusercontent.com/830253/168308961-12976867-a7a5-461e-a126-b245128fe9db.png)
+![runes3](https://user-images.githubusercontent.com/830253/168308970-e31e8d5a-edd7-4ed8-b1f7-7be77cf62b48.png)
+
+## sdTruchet
+[⬆️](#nodegroup-previews)
+
+![truchet](https://user-images.githubusercontent.com/830253/168408451-f2907227-c091-4aa7-a468-618d494d2e58.png)
+
 # 3D SDF Primitives
 
 ## sdSphere
@@ -449,14 +467,6 @@ Adapted from [Ellipse - distance 2D II](https://www.shadertoy.com/view/4lsXDN) w
 Colorizes a distance field.
 
 ![sdviewer](https://user-images.githubusercontent.com/830253/164009892-3db907d5-bd0e-4e5d-91a1-16571a2cbe64.jpg)
-
-## sdRunes
-[⬆️](#nodegroup-previews)
-makes a rune in the 0..1 uv space (Adapted from [Shadertoy](https://www.shadertoy.com/view/MsXSRn))
-
-![runes1](https://user-images.githubusercontent.com/830253/168308940-1dec08d2-46a3-473c-929d-cfcadf19079d.png)
-![runes2](https://user-images.githubusercontent.com/830253/168308961-12976867-a7a5-461e-a126-b245128fe9db.png)
-![runes3](https://user-images.githubusercontent.com/830253/168308970-e31e8d5a-edd7-4ed8-b1f7-7be77cf62b48.png)
 
 
 
