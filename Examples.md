@@ -89,7 +89,6 @@ All of the following examples uses the object coordinates as the input vector (T
 
 [Misc](#misc)
 - [sdViewer](#sdviewer)
-- [sdRunes](#sdrunes)
 
 # SDF Primitves
 
@@ -468,8 +467,6 @@ makes a rune in the 0..1 uv space (Adapted from [Shadertoy](https://www.shaderto
 Colorizes a distance field.
 
 ![sdviewer](https://user-images.githubusercontent.com/830253/164009892-3db907d5-bd0e-4e5d-91a1-16571a2cbe64.jpg)
-
-
 
 
 
