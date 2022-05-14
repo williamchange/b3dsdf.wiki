@@ -350,12 +350,12 @@ Adapted from [Ellipse - distance 2D II](https://www.shadertoy.com/view/4lsXDN) w
 ## sdSphere
 [⬆️](#nodegroup-previews)
 
-![sphere](https://user-images.githubusercontent.com/830253/168381084-d645b333-b581-4669-913d-026c5f234426.png)
+![sphere](https://user-images.githubusercontent.com/830253/168407150-328e78d2-2069-4661-8aa4-8bcfdf618de0.png)
 
 ## sdBox3D
 [⬆️](#nodegroup-previews)
 
-![box3d](https://user-images.githubusercontent.com/830253/168381096-ab3fe3c5-ebf5-4846-8f42-89f9dd885390.png)
+![box3d](https://user-images.githubusercontent.com/830253/168407153-7eecafa6-460f-4192-97f2-78def4efebf6.png)
 
 # SDF Operators
 
