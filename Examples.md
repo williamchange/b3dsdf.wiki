@@ -67,6 +67,7 @@ All of the following examples uses the object coordinates as the input vector (T
 - [sdBox3D](#sdbox3d)
 - [sdTorus](#sdtorus)
 - [sdLink](#sdlink)
+- [sdBezier](#sdbezier3d)
 
 [SDF Operators](#sdf-operators)
 - [opOnion](#oponion)
@@ -387,6 +388,11 @@ makes a rune in the 0..1 uv space (Adapted from [Shadertoy](https://www.shaderto
 [⬆️](#nodegroup-previews)
 
 ![link](https://user-images.githubusercontent.com/830253/168415276-89ad0b72-79e3-4c50-9906-4bb9cd5c8fb2.png)
+
+## sdBezier3D
+[⬆️](#nodegroup-previews)
+
+![bezier3d](https://user-images.githubusercontent.com/830253/168416624-065b4f39-185b-4661-aa5b-b1449d2e77fe.png)
 
 # SDF Operators
 
