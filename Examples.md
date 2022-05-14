@@ -61,6 +61,7 @@ All of the following examples uses the object coordinates as the input vector (T
 [3D SDF Primitives](#3d-sdf-primitives)
 - [sdSphere](#sdsphere)
 - [sdBox3D](#sdbox3d)
+- [sdTorus](#sdTorus)
 
 [SDF Operators](#sdf-operators)
 - [opOnion](#oponion)
@@ -356,6 +357,11 @@ Adapted from [Ellipse - distance 2D II](https://www.shadertoy.com/view/4lsXDN) w
 [⬆️](#nodegroup-previews)
 
 ![box3d](https://user-images.githubusercontent.com/830253/168407153-7eecafa6-460f-4192-97f2-78def4efebf6.png)
+
+## sdTorus
+[⬆️](#nodegroup-previews)
+
+![torus](https://user-images.githubusercontent.com/830253/168407577-f527730b-eb74-4c7b-8406-9999b2ec0053.png)
 
 # SDF Operators
 
