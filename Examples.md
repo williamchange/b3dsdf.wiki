@@ -87,6 +87,7 @@ All of the following examples uses the object coordinates as the input vector (T
 
 [Vector Operators](#vector-operators)
 - [opPolar](#oppolar)
+- [opBend](#opBend)
 
 [Misc](#misc)
 - [sdViewer](#sdviewer)
@@ -466,6 +467,11 @@ makes a rune in the 0..1 uv space (Adapted from [Shadertoy](https://www.shaderto
 ![oppolar1](https://user-images.githubusercontent.com/830253/165139527-64322e23-566c-4b00-a82e-cdbd3ddf6a74.png)
 ![oppolar2](https://user-images.githubusercontent.com/830253/165139731-8a1dfc8b-d871-44d8-941d-27ce63316d5e.png)
 ![oppolar3](https://user-images.githubusercontent.com/830253/165140143-2327c236-16f2-4d00-9652-0fa30143eb23.png)
+
+## opBend
+[⬆️](#nodegroup-previews) Bend position
+
+![Artboard](https://user-images.githubusercontent.com/830253/168415493-1f215ef5-aeb9-42f5-9278-a86fe160ef65.png)
 
 # Misc
 ## sdViewer
