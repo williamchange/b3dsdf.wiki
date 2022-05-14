@@ -361,7 +361,7 @@ Adapted from [Ellipse - distance 2D II](https://www.shadertoy.com/view/4lsXDN) w
 ## sdTorus
 [⬆️](#nodegroup-previews)
 
-![torus](https://user-images.githubusercontent.com/830253/168407577-f527730b-eb74-4c7b-8406-9999b2ec0053.png)
+![torus](https://user-images.githubusercontent.com/830253/168408391-3d37b259-faa1-4064-89c4-ffc552e39213.png)
 
 # SDF Operators
 
