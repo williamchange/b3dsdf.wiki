@@ -60,6 +60,7 @@ All of the following examples uses the object coordinates as the input vector (T
 
 [Patterns](#patterns)
 - [sdRunes](#sdRunes)
+- [sdTruchet](#sdTruchet)
 
 [3D SDF Primitives](#3d-sdf-primitives)
 - [sdSphere](#sdsphere)
