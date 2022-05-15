@@ -67,6 +67,7 @@ All of the following examples uses the object coordinates as the input vector (T
 - [sdBox3D](#sdbox3d)
 - [sdBoxFrame](#sdboxframe)
 - [sdTorus](#sdtorus)
+- [sdSegment](#sdsegment3D)
 - [sdLink](#sdlink)
 - [sdBezier](#sdbezier3d)
 
