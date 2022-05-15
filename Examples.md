@@ -64,7 +64,7 @@ All of the following examples uses the object coordinates as the input vector (T
 
 [3D SDF Primitives](#3d-sdf-primitives)
 - [sdSphere](#sdsphere)
-- [sdBox3D](#sdbox3d)
+- [sdBox](#sdbox3d)
 - [sdBoxFrame](#sdboxframe)
 - [sdTorus](#sdtorus)
 - [sdSegment](#sdsegment3D)
