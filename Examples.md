@@ -63,13 +63,14 @@ All of the following examples uses the object coordinates as the input vector (T
 - [sdTruchet](#sdTruchet)
 
 [3D SDF Primitives](#3d-sdf-primitives)
-- [sdSphere](#sdsphere)
+- [sdBezier](#sdbezier3d)
 - [sdBox](#sdbox3d)
 - [sdBoxFrame](#sdboxframe)
-- [sdTorus](#sdtorus)
-- [sdSegment](#sdsegment3D)
 - [sdLink](#sdlink)
-- [sdBezier](#sdbezier3d)
+- [sdSegment](#sdsegment3D)
+- [sdSphere](#sdsphere)
+- [sdTorus](#sdtorus)
+- [sdVerticalSegment](#sdverticalsegment)
 
 [SDF Operators](#sdf-operators)
 - [opOnion](#oponion)
@@ -390,6 +391,11 @@ makes a rune in the 0..1 uv space (Adapted from [Shadertoy](https://www.shaderto
 [⬆️](#nodegroup-previews)
 
 ![torus](https://user-images.githubusercontent.com/830253/168408391-3d37b259-faa1-4064-89c4-ffc552e39213.png)
+
+## sdVerticalSegment
+[⬆️](#nodegroup-previews)
+
+![verticalsegment](https://user-images.githubusercontent.com/830253/168462356-3bb52bce-54b7-4a0a-b11c-e0d06a8e1ef0.png)
 
 ## sdSegment3D
 [⬆️](#nodegroup-previews)
