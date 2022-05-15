@@ -378,7 +378,7 @@ makes a rune in the 0..1 uv space (Adapted from [Shadertoy](https://www.shaderto
 ## sdBox3D
 [⬆️](#nodegroup-previews)
 
-![box3d](https://user-images.githubusercontent.com/830253/168407153-7eecafa6-460f-4192-97f2-78def4efebf6.
+![box3d](https://user-images.githubusercontent.com/830253/168407153-7eecafa6-460f-4192-97f2-78def4efebf6.png)
 
 ## sdBoxFrame
 [⬆️](#nodegroup-previews)
@@ -389,6 +389,11 @@ makes a rune in the 0..1 uv space (Adapted from [Shadertoy](https://www.shaderto
 [⬆️](#nodegroup-previews)
 
 ![torus](https://user-images.githubusercontent.com/830253/168408391-3d37b259-faa1-4064-89c4-ffc552e39213.png)
+
+## sdSegment3D
+[⬆️](#nodegroup-previews)
+
+![segment3d](https://user-images.githubusercontent.com/830253/168459446-652356e1-0e09-4666-8afd-58a239e3079e.png)
 
 ## sdLink
 [⬆️](#nodegroup-previews)
