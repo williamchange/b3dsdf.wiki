@@ -69,6 +69,7 @@ All of the following examples uses the object coordinates as the input vector (T
 - [sdBox](#sdbox3d)
 - [sdBoxFrame](#sdboxframe)
 - [sdCappedTorus](#sdcappedtorus)
+- [sdEllipsoid](#sdellipsoid)
 - [sdLink](#sdlink)
 - [sdSegment](#sdsegment3D)
 - [sdSphere](#sdsphere)
@@ -394,6 +395,11 @@ makes a rune in the 0..1 uv space (Adapted from [Shadertoy](https://www.shaderto
 [⬆️](#nodegroup-previews)
 
 ![cappedtorus](https://user-images.githubusercontent.com/830253/168474032-8282350d-a232-4f00-b5f5-b16c917d7116.png)
+
+## sdEllipsoid
+[⬆️](#nodegroup-previews)
+
+![ellipsoid](https://user-images.githubusercontent.com/830253/168503617-5345b7b8-8056-4303-81c4-35cf0364cd51.png)
 
 ## sdTorus
 [⬆️](#nodegroup-previews)
