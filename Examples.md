@@ -409,7 +409,7 @@ makes a rune in the 0..1 uv space (Adapted from [Shadertoy](https://www.shaderto
 ## sdVerticalSegment
 [⬆️](#nodegroup-previews)
 
-![verticalsegment](https://user-images.githubusercontent.com/830253/168462356-3bb52bce-54b7-4a0a-b11c-e0d06a8e1ef0.png)
+![verticalsegment](https://user-images.githubusercontent.com/830253/168503734-c508f650-79bd-4231-988b-9cb4ada59520.png)
 
 ## sdSegment3D
 [⬆️](#nodegroup-previews)
