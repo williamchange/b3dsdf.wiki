@@ -73,6 +73,7 @@ All of the following examples uses the object coordinates as the input vector (T
 - [sdLink](#sdlink)
 - [sdSegment](#sdsegment3D)
 - [sdSphere](#sdsphere)
+- [sdSolidAngle](#sdsolidangle)
 - [sdTorus](#sdtorus)
 - [sdVerticalSegment](#sdverticalsegment)
 
@@ -415,6 +416,11 @@ makes a rune in the 0..1 uv space (Adapted from [Shadertoy](https://www.shaderto
 [⬆️](#nodegroup-previews)
 
 ![segment3d](https://user-images.githubusercontent.com/830253/168459446-652356e1-0e09-4666-8afd-58a239e3079e.png)
+
+## sdSolidAngle
+[⬆️](#nodegroup-previews)
+
+![sdsolidangle](https://user-images.githubusercontent.com/830253/168737767-b98b58cf-e8ab-41a8-b670-f96061c8d9e2.png)
 
 ## sdLink
 [⬆️](#nodegroup-previews)
