@@ -492,6 +492,7 @@ makes a rune in the 0..1 uv space (Adapted from [Shadertoy](https://www.shaderto
 
 ![uvgrid](https://user-images.githubusercontent.com/830253/164175452-ebe22d11-e69c-4e04-a1aa-2fe4d65edad1.png)
 ![uvgridcellid](https://user-images.githubusercontent.com/830253/164175519-a9a712f8-2a6c-464c-8632-72245cb17bf3.png)
+![uvgridrunningbond](https://user-images.githubusercontent.com/830253/168967636-02dcf720-deb7-4c82-8c75-99d5cc57d9e3.png)
 
 ## opUVRandomRotate
 [⬆️](#nodegroup-previews)
