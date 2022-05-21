@@ -1,8 +1,16 @@
 # Nodegroup Previews
 
-**Note:** This page is work in progress.
+**Note** This page is work in progress(incomplete).
 
 All of the following examples uses the object coordinates as the input vector (Texture Coordinates > Object) on a plane, with the exception of 3D primitives which were raymarched with the UV sphere.
+
+Quick Navigation:
+[2D SDF](#2d-sdf-primitives) /
+[3D SDF](#3d-sdf-primitives) /
+[Patterns](#sdf-patterns) /
+[SDF Operators](#sdf-operators) /
+[UV Operators](#uv-operators) /
+[Vector Operators](#vector-operators)
 
 [2D SDF Primitves](#2d-sdf-primitives)
 - [sdArc](#sdarc)
@@ -73,6 +81,7 @@ All of the following examples uses the object coordinates as the input vector (T
 - [sdCutSphere](#sdcutsphere)
 - [sdEllipsoid](#sdellipsoid)
 - [sdLink](#sdlink)
+- [sdOctahedron](#sdoctahedron)
 - [sdSegment](#sdsegment3D)
 - [sdSphere](#sdsphere)
 - [sdSolidAngle](#sdsolidangle)
@@ -438,6 +447,11 @@ makes a rune in the 0..1 uv space (Adapted from [Shadertoy](https://www.shaderto
 [⬆️](#nodegroup-previews)
 
 ![link](https://user-images.githubusercontent.com/830253/168415276-89ad0b72-79e3-4c50-9906-4bb9cd5c8fb2.png)
+
+## sdOctahedron
+[⬆️](#nodegroup-previews)
+
+![Artboard](https://user-images.githubusercontent.com/830253/169638088-820cd1b9-b9da-4962-b830-22233397bbd4.png)
 
 ## sdBezier3D
 [⬆️](#nodegroup-previews)
