@@ -38,6 +38,7 @@ Quick Navigation:
 - [sdPentagon](#sdpentagon)
 - [sdPie](#sdpie)
 - [sdQuad](#sdquad)
+- [sdQuadraticCircle](#sdquadraticcircle)
 - [sdRhombus](#sdrhombus)
 - [sdRoundedBox](#sdroundedbox)
 - [sdRoundedX](#sdroundedx)
@@ -247,6 +248,11 @@ Adapted from [Ellipse - distance 2D II](https://www.shadertoy.com/view/4lsXDN) w
 [⬆️](#nodegroup-previews)
 
 ![quad](https://user-images.githubusercontent.com/830253/163721847-4e4a5fc5-633e-4240-9a48-b0f5f0e4f806.jpg)
+
+## sdQuadraticCircle
+[⬆️](#nodegroup-previews)
+
+![quadraticcircle](https://user-images.githubusercontent.com/830253/169975950-e3169fde-3859-4f71-a16c-fbf85faf1c64.png)
 
 ## sdRhombus
 [⬆️](#nodegroup-previews)
