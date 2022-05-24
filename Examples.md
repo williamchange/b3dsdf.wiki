@@ -49,6 +49,8 @@ Quick Navigation:
 - [sdSpiralASquare](#sdspiralasquare)
 - [sdStar](#sdstar)
 - [sdStar5](#sdstar5)
+- [sdSquircle](#sdsquircle)
+- [sdSquircleCheap](#sdsquirclecheap)
 - [sdTrapezoid](#sdtrapezoid)
 - [sdTrapezoidY](#sdtrapezoidy)
 - [sdTunnel](#sdtunnel)
@@ -300,6 +302,16 @@ Adapted from [Ellipse - distance 2D II](https://www.shadertoy.com/view/4lsXDN) w
 [⬆️](#nodegroup-previews)
 
 ![star5](https://user-images.githubusercontent.com/830253/163721888-bddc1df5-68ab-4543-9391-177be0ef3277.jpg)
+
+## sdSquircle
+[⬆️](#nodegroup-previews)
+
+![squircle](https://user-images.githubusercontent.com/830253/169974290-307e9479-0161-4b99-b156-4fd4ade4e5dd.png)
+
+## sdSquircleCheap
+[⬆️](#nodegroup-previews)
+
+![squirclecheap](https://user-images.githubusercontent.com/830253/169974308-699ad21e-0105-4d92-867c-5b8482488293.png)
 
 ## sdTrapezoid
 [⬆️](#nodegroup-previews)
