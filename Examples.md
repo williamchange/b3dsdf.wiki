@@ -17,6 +17,7 @@ Quick Navigation:
 - [sdBezier](#sdbezier)
 - [sdBlobbyCross](#sdblobbycross)
 - [sdBox](#sdbox)
+- [sdBoxOriented](#sdboxoriented)
 - [sdCircle](#sdcircle)
 - [sdCosine](#sdcosine)
 - [sdCross](#sdcross)
@@ -140,6 +141,11 @@ Quick Navigation:
 [⬆️](#nodegroup-previews)
 
 ![box](https://user-images.githubusercontent.com/830253/163707003-5cb33b1a-22f9-4344-892a-69dd0e1d9ab0.jpg)
+
+## sdBoxOriented
+[⬆️](#nodegroup-previews)
+
+![boxoriented](https://user-images.githubusercontent.com/830253/170239054-e9939d09-6409-446d-9051-0c6973371d18.png)
 
 ## sdCircle
 [⬆️](#nodegroup-previews)
