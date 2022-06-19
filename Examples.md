@@ -91,6 +91,7 @@ Quick Navigation:
 - [sdSphere](#sdsphere)
 - [sdSolidAngle](#sdsolidangle)
 - [sdTorus](#sdtorus)
+- [sdTriangle3D](#sdtriangle3d)
 - [sdVerticalSegment](#sdverticalsegment)
 
 [SDF Operators](#sdf-operators)
@@ -455,6 +456,11 @@ makes a rune in the 0..1 uv space (Adapted from [Shadertoy](https://www.shaderto
 [⬆️](#nodegroup-previews)
 
 ![torus](https://user-images.githubusercontent.com/830253/168408391-3d37b259-faa1-4064-89c4-ffc552e39213.png)
+
+## sdTriangle3D
+[⬆️](#nodegroup-previews)
+
+![triangle3d](https://user-images.githubusercontent.com/830253/174478406-828203be-2d59-4463-a652-d08d88f6a142.png)
 
 ## sdVerticalSegment
 [⬆️](#nodegroup-previews)
