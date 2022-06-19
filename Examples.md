@@ -26,7 +26,7 @@ Quick Navigation:
 - [sdCutDisk](#sdcutdisk)
 - [sdEgg](#sdegg)
 - [sdEllipse](#sdellipse)
-- [sdEllipseNewton](#sdellipsenewton)
+- [sdEllipseN](#sdellipsen)
 - [sdFlatJoint](#sdflatjoint)
 - [sdRoundJoint](#sdroundjoint)
 - [sdHeart](#sdheart)
@@ -183,11 +183,13 @@ This is the same as subtracting a constant from the vector length node
 [⬆️](#nodegroup-previews)
 Adapted from [Ellipse - SDF (trigless, 3 iter)](https://www.shadertoy.com/view/tt3yz7)
 
-![ellipse](https://user-images.githubusercontent.com/830253/163754086-4d62dac1-4ca7-43a4-8827-338fd324454d.jpg)
+![Artboard](https://user-images.githubusercontent.com/830253/174478697-deae8771-d217-4b49-8a01-4d6d86d28721.png)
 
-## sdEllipseNewton
+## sdEllipseN
 [⬆️](#nodegroup-previews)
 Adapted from [Ellipse - distance 2D II](https://www.shadertoy.com/view/4lsXDN) which uses the newton solver
+
+![ellipsen](https://user-images.githubusercontent.com/830253/174478651-c2d3ea83-63c4-4ccd-9246-c4fe1341689a.png)
 
 ## sdFlatJoint
 [⬆️](#nodegroup-previews)
