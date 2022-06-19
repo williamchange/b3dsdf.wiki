@@ -91,7 +91,7 @@ Quick Navigation:
 - [sdSphere](#sdsphere)
 - [sdSolidAngle](#sdsolidangle)
 - [sdTorus](#sdtorus)
-- [sdTriangle3D](#sdtriangle3d)
+- [sdTriangle](#sdtriangle3d)
 - [sdVerticalSegment](#sdverticalsegment)
 
 [SDF Operators](#sdf-operators)
