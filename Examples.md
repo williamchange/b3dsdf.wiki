@@ -8,9 +8,9 @@ All of the following examples uses the object coordinates as the input vector (T
 [2D SDF (L-inf)](#2d-sdf-primitives-l-infmax-norm) /
 [3D SDF](#3d-sdf-primitves) /
 [Patterns](#sdf-patterns) /
-[SDF Operators](#sdf-operators) /
-[UV Operators](#uv-operators) /
-[Vector Operators](#vector-operators) /
+[SDF Ops](#sdf-operators) /
+[UV Ops](#uv-operators) /
+[Vector Ops](#vector-operators) /
 [Tiling](#tiling) /
 [Misc](#misc)
 
