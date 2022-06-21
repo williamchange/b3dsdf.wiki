@@ -4,7 +4,6 @@
 
 All of the following examples uses the object coordinates as the input vector (Texture Coordinates > Object) on a plane, with the exception of 3D primitives which were raymarched with the UV sphere.
 
-Quick Navigation:
 [2D SDF](#2d-sdf-primitives) /
 [2D SDF (L-inf/Max Norm)](#2d-sdf-primitives-l-infmax-norm) /
 [3D SDF](#3d-sdf-primitves) /
