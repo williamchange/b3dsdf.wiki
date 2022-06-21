@@ -69,6 +69,7 @@ All of the following examples uses the object coordinates as the input vector (T
 - [sdBoxLN](#sdboxln)
 - [sdCircleLN](#sdcircleln)
 - [sdEllipseLN](#sdellipseln)
+- [sdParabolaLN)(#sdparabolaln)
 
 [SDF Triangle](#sdf-triangle)
 - [sdTriangle](#sdtriangle)
@@ -395,6 +396,11 @@ Adapted from [Ellipse - distance 2D II](https://www.shadertoy.com/view/4lsXDN) w
 [⬆️](#nodegroup-previews)
 
 ![ellipseln](https://user-images.githubusercontent.com/830253/174820256-a8c446e4-cca5-445f-97b7-5d179409388a.png)
+
+## sdParabolaLN
+[⬆️](#nodegroup-previews)
+
+![parabolaln](https://user-images.githubusercontent.com/830253/174827629-1d6ce623-d434-4375-b8f3-142f8fea1b06.png)
 
 # SDF Triangle
 
