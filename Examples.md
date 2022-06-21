@@ -5,7 +5,9 @@
 All of the following examples uses the object coordinates as the input vector (Texture Coordinates > Object) on a plane, with the exception of 3D primitives which were raymarched with the UV sphere.
 
 Quick Navigation:
-[3D SDF](#3d-sdf-primitives) /
+[2D SDF](#2d-sdf-primitives) /
+[2D SDF (L-inf/Max Norm)](#2d-sdf-primitives-l-infmax-norm) /
+[3D SDF](#3d-sdf-primitves) /
 [Patterns](#sdf-patterns) /
 [SDF Operators](#sdf-operators) /
 [UV Operators](#uv-operators) /
@@ -13,7 +15,7 @@ Quick Navigation:
 [Tiling](#tiling) /
 [Misc](#misc)
 
-[2D SDF Primitves](#2d-sdf-primitives)
+[2D SDF Primitives](#2d-sdf-primitives)
 - [sdArc](#sdarc)
 - [sdArrow](#sdarrow)
 - [sdBezier](#sdbezier)
@@ -63,6 +65,11 @@ Quick Navigation:
 - [sdStairs](#sdstairs)
 - [sdUnevenCapsule](#sdunevencapsule)
 - [sdUnevenCapsuleY](#sdunevencapsuley)
+
+[2D SDF (L-inf/Max Norm)](#2d-sdfln-primitives)
+- [sdBoxLN](#sdboxln)
+- [sdCircleLN](#sdcircleln)
+- [sdEllipseLN](#sdellipseln)
 
 [SDF Triangle](#sdf-triangle)
 - [sdTriangle](#sdtriangle)
@@ -121,7 +128,7 @@ Quick Navigation:
 [Misc](#misc)
 - [sdViewer](#sdviewer)
 
-# SDF Primitves
+# 2D SDF Primitives
 
 ## sdArc
 [⬆️](#nodegroup-previews)
@@ -183,7 +190,7 @@ This is the same as subtracting a constant from the vector length node
 [⬆️](#nodegroup-previews)
 Adapted from [Ellipse - SDF (trigless, 3 iter)](https://www.shadertoy.com/view/tt3yz7)
 
-![Artboard](https://user-images.githubusercontent.com/830253/174478697-deae8771-d217-4b49-8a01-4d6d86d28721.png)
+![ellipse](https://user-images.githubusercontent.com/830253/174478697-deae8771-d217-4b49-8a01-4d6d86d28721.png)
 
 ## sdEllipseN
 [⬆️](#nodegroup-previews)
@@ -373,6 +380,22 @@ Adapted from [Ellipse - distance 2D II](https://www.shadertoy.com/view/4lsXDN) w
 
 ![unevencapsule](https://user-images.githubusercontent.com/830253/165140812-1bf1fd5d-c92f-400c-b83c-f2b8603931c7.png)
 
+# 2D SDF Primitives (L-inf/Max Norm)
+
+## sdBoxLN
+[⬆️](#nodegroup-previews)
+
+![boxln](https://user-images.githubusercontent.com/830253/174820055-dee0b0ab-db1a-4739-9930-da79945640f6.png)
+
+## sdCircleLN
+[⬆️](#nodegroup-previews)
+
+![circleln](https://user-images.githubusercontent.com/830253/174820143-4348aa55-b7f0-4b66-9965-85de58a123a6.png)
+
+## sdEllipseLN
+[⬆️](#nodegroup-previews)
+
+![ellipseln](https://user-images.githubusercontent.com/830253/174820256-a8c446e4-cca5-445f-97b7-5d179409388a.png)
 
 # SDF Triangle
 
