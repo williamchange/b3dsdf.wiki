@@ -69,7 +69,7 @@ All of the following examples uses the object coordinates as the input vector (T
 - [sdBoxLN](#sdboxln)
 - [sdCircleLN](#sdcircleln)
 - [sdEllipseLN](#sdellipseln)
-- [sdParabolaLN)(#sdparabolaln)
+- [sdParabolaLN](#sdparabolaln)
 - [sdParabolaSegmentLN](#sdparabolasegmentln)
 - [sdLineLN](#sdlineln)
 - [sdRoundBoxLN](#sdroundboxln)
