@@ -126,6 +126,7 @@ All of the following examples uses the object coordinates as the input vector (T
 [Vector Operators](#vector-operators)
 - [opPolar](#oppolar)
 - [opBend](#opBend)
+- [opElongate](#opElongate)
 
 [Tiling](#tiling)
 - [opHexagonGrid]($ophexagongrid)
@@ -637,6 +638,11 @@ makes a rune in the 0..1 uv space (Adapted from [Shadertoy](https://www.shaderto
 [⬆️](#nodegroup-previews) Bend position
 
 ![Artboard](https://user-images.githubusercontent.com/830253/168415493-1f215ef5-aeb9-42f5-9278-a86fe160ef65.png)
+
+## opElongate
+[⬆️](#nodegroup-previews) Elongate along axis(s)
+
+![elongate](https://user-images.githubusercontent.com/830253/175336065-eeb2affe-5c5d-4de7-9e0a-bdd2bcf5128e.png)
 
 # Tiling
 
