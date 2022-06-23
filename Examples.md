@@ -98,6 +98,7 @@ All of the following examples uses the object coordinates as the input vector (T
 - [sdEllipsoid](#sdellipsoid)
 - [sdLink](#sdlink)
 - [sdOctahedron](#sdoctahedron)
+- [sdRoundedCylinder](#sdroundecylinder)
 - [sdSegment](#sdsegment3D)
 - [sdSphere](#sdsphere)
 - [sdSolidAngle](#sdsolidangle)
@@ -545,6 +546,11 @@ makes a rune in the 0..1 uv space (Adapted from [Shadertoy](https://www.shaderto
 [⬆️](#nodegroup-previews)
 
 ![bezier3d](https://user-images.githubusercontent.com/830253/168416624-065b4f39-185b-4661-aa5b-b1449d2e77fe.png)
+
+## sdRoundedCylinder
+[⬆️](#nodegroup-previews)
+
+![roundedcylinder](https://user-images.githubusercontent.com/830253/175325006-cbc04c1e-851a-4ac5-a69d-2b0d6afd31c1.png)
 
 # SDF Operators
 
