@@ -640,7 +640,7 @@ makes a rune in the 0..1 uv space (Adapted from [Shadertoy](https://www.shaderto
 ![Artboard](https://user-images.githubusercontent.com/830253/168415493-1f215ef5-aeb9-42f5-9278-a86fe160ef65.png)
 
 ## opElongate
-[⬆️](#nodegroup-previews) Elongate along axis(s)
+[⬆️](#nodegroup-previews) Elongate along axes
 
 ![elongate](https://user-images.githubusercontent.com/830253/175336065-eeb2affe-5c5d-4de7-9e0a-bdd2bcf5128e.png)
 
