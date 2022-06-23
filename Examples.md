@@ -6,7 +6,7 @@ All of the following examples uses the object coordinates as the input vector (T
 
 [2D SDF](#2d-sdf-primitives) /
 [2D SDF (L-inf)](#2d-sdf-primitives-l-infmax-norm) /
-[3D SDF](#3d-sdf-primitves) /
+[3D SDF](#3d-sdf-primitives) /
 [Patterns](#sdf-patterns) /
 [SDF Ops](#sdf-operators) /
 [UV Ops](#uv-operators) /
