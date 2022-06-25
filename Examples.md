@@ -96,6 +96,7 @@ All of the following examples uses the object coordinates as the input vector (T
 - [sdCutHollowSphere](#sdcuthollowsphere)
 - [sdCutSphere](#sdcutsphere)
 - [sdEllipsoid](#sdellipsoid)
+- [sdHexPrism](#sdhexprism)
 - [sdLink](#sdlink)
 - [sdOctahedron](#sdoctahedron)
 - [sdRoundedCylinder](#sdroundecylinder)
@@ -508,6 +509,11 @@ makes a rune in the 0..1 uv space (Adapted from [Shadertoy](https://www.shaderto
 [⬆️](#nodegroup-previews)
 
 ![ellipsoid](https://user-images.githubusercontent.com/830253/168503617-5345b7b8-8056-4303-81c4-35cf0364cd51.png)
+
+## sdHexPrism
+[⬆️](#nodegroup-previews)
+
+![hexprism](https://user-images.githubusercontent.com/830253/175774683-cb119b03-b054-4a54-a151-4c8c8ea42342.png)
 
 ## sdTorus
 [⬆️](#nodegroup-previews)
