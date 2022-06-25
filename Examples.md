@@ -108,6 +108,7 @@ All of the following examples uses the object coordinates as the input vector (T
 - [sdTriangle](#sdtriangle3d)
 - [sdTriPrism](#sdtriprism)
 - [sdVerticalSegment](#sdverticalsegment)
+- [sdVerticalCappedCone](#sdverticalcappedcone)
 
 [SDF Operators](#sdf-operators)
 - [opOnion](#oponion)
@@ -535,6 +536,11 @@ makes a rune in the 0..1 uv space (Adapted from [Shadertoy](https://www.shaderto
 [⬆️](#nodegroup-previews)
 
 ![verticalsegment](https://user-images.githubusercontent.com/830253/168503734-c508f650-79bd-4231-988b-9cb4ada59520.png)
+
+## sdVerticalCappedCone
+[⬆️](#nodegroup-previews)
+
+![Artboard](https://user-images.githubusercontent.com/830253/175782929-b48806ef-6a02-447b-9c77-93c662c18124.png)
 
 ## sdSegment3D
 [⬆️](#nodegroup-previews)
