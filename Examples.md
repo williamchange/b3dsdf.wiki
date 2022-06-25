@@ -621,12 +621,12 @@ makes a rune in the 0..1 uv space (Adapted from [Shadertoy](https://www.shaderto
 ![groove2](https://user-images.githubusercontent.com/830253/165148862-dd846a7c-6bf9-4c6d-91cd-5585b4bf029b.png)
 
 ## opTongue
-[⬆️](#nodegroup-preview) intersection with tongue cut out (see [fOpTongue](https://mercury.sexy/hg_sdf/) for more info)
+[⬆️](#nodegroup-previews) intersection with tongue cut out (see [fOpTongue](https://mercury.sexy/hg_sdf/) for more info)
 
 ![tongue](https://user-images.githubusercontent.com/830253/165149422-2b436b80-5b65-48ea-8d9e-6ef9bc307c44.png)
 
 ## opUnion
-[⬆️](#nodegroup-preview)
+[⬆️](#nodegroup-previews)
 
 ![union](https://user-images.githubusercontent.com/830253/165149954-1087eac1-ff61-4da4-98ec-d32ce2ab6c44.png)
 
