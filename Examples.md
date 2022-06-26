@@ -537,7 +537,7 @@ makes a rune in the 0..1 uv space (Adapted from [Shadertoy](https://www.shaderto
 ## sdTriPrismBound
 [⬆️](#nodegroup-previews)
 
-![triprismbound](https://user-images.githubusercontent.com/830253/175354306-06819968-145c-4a20-93f8-9d1f5e83ab7b.png)
+![triprismbound](https://user-images.githubusercontent.com/830253/175816567-fbf20d6a-6fef-4f29-8470-830fedf6a85b.png)
 
 ## sdVerticalSegment
 [⬆️](#nodegroup-previews)
