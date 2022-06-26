@@ -101,6 +101,7 @@ All of the following examples uses the object coordinates as the input vector (T
 - [sdLink](#sdlink)
 - [sdOctahedron](#sdoctahedron)
 - [sdRoundedCylinder](#sdroundecylinder)
+- [sdRoundCone](#sdRoundCone)
 - [sdRhombus3D](#sdrhombus3d)
 - [sdSegment](#sdsegment3D)
 - [sdSphere](#sdsphere)
@@ -577,6 +578,11 @@ makes a rune in the 0..1 uv space (Adapted from [Shadertoy](https://www.shaderto
 [⬆️](#nodegroup-previews)
 
 ![roundedcylinder](https://user-images.githubusercontent.com/830253/175325006-cbc04c1e-851a-4ac5-a69d-2b0d6afd31c1.png)
+
+## sdRoundCone
+[⬆️](#nodegroup-previews)
+
+![roundcone](https://user-images.githubusercontent.com/830253/175814773-b7a0e906-9370-4a4d-89ac-52843b4a9162.png)
 
 ## sdRhombus3D
 [⬆️](#nodegroup-previews)
