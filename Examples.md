@@ -109,6 +109,7 @@ All of the following examples uses the object coordinates as the input vector (T
 - [sdTorus](#sdtorus)
 - [sdTriangle](#sdtriangle3d)
 - [sdTriPrismBound](#sdtriprismbound)
+- [sdTriPrism](#sdtriprism)
 - [sdVerticalSegment](#sdverticalsegment)
 - [sdVerticalCappedCone](#sdverticalcappedcone)
 
@@ -538,6 +539,11 @@ makes a rune in the 0..1 uv space (Adapted from [Shadertoy](https://www.shaderto
 [⬆️](#nodegroup-previews)
 
 ![triprismbound](https://user-images.githubusercontent.com/830253/175816567-fbf20d6a-6fef-4f29-8470-830fedf6a85b.png)
+
+## sdTriPrism
+[⬆️](#nodegroup-previews)
+
+![triprism](https://user-images.githubusercontent.com/830253/175818666-f0924015-b3f9-4a91-8752-b3b6c173cb93.png)
 
 ## sdVerticalSegment
 [⬆️](#nodegroup-previews)
