@@ -34,6 +34,7 @@ All of the following examples uses the object coordinates as the input vector (T
 - [sdHexagon](#sdhexagon)
 - [sdHexagram](#sdhexagram)
 - [sdHorseshoe](#sdhorseshoe)
+- [sdHyperbolicCross](#sdhyperboliccross)
 - [sdMoon](#sdmoon)
 - [sdNgon](#sdngon)
 - [sdOctogon](#sdoctogon)
@@ -246,6 +247,11 @@ Adapted from [Ellipse - distance 2D II](https://www.shadertoy.com/view/4lsXDN) w
 [⬆️](#nodegroup-previews)
 
 ![horseshoe](https://user-images.githubusercontent.com/830253/163711407-a28f1132-dbb0-437d-8c66-5199c6106412.jpg)
+
+## sdHyperbolicCross
+[⬆️](#nodegroup-previews)
+
+![hyperboliccross](https://user-images.githubusercontent.com/830253/189928154-d63a06fb-1890-49c8-8b1c-f74e17f41b23.png)
 
 ## sdMoon
 [⬆️](#nodegroup-previews)
