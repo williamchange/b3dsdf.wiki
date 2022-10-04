@@ -4,9 +4,9 @@
 
 All of the following examples uses the object coordinates as the input vector (Texture Coordinates > Object) on a plane, with the exception of 3D primitives which were raymarched using UV sphere as a container.
 
-[2D SDF](#2d-sdf-primitives) /
-[2D SDF (L-inf)](#2d-sdf-primitives-l-infmax-norm) /
-[3D SDF](#3d-sdf-primitives) /
+[2D](#2d-sdf-primitives) /
+[2D L-inf](#2d-sdf-primitives-l-infmax-norm) /
+[3D](#3d-sdf-primitives) /
 [Patterns](#sdf-patterns) /
 [SDF Ops](#sdf-operators) /
 [UV Ops](#uv-operators) /
@@ -25,6 +25,7 @@ All of the following examples uses the object coordinates as the input vector (T
 - [sdCosine](#sdcosine)
 - [sdCross](#sdcross)
 - [sdCutDisk](#sdcutdisk)
+- [sdCircleWave](#sdcirclewave)
 - [sdEgg](#sdegg)
 - [sdEllipse](#sdellipse)
 - [sdEllipseN](#sdellipsen)
@@ -198,6 +199,11 @@ This is the same as subtracting a constant from the vector length node
 [⬆️](#nodegroup-previews)
 
 ![cutdisk](https://user-images.githubusercontent.com/830253/163707696-a006e854-6f48-4268-aab7-d24553c53bb2.jpg)
+
+## sdCircleWave
+[⬆️](#nodegroup-previews)
+
+![circlewave](https://user-images.githubusercontent.com/830253/193732927-1f23a975-55e5-433e-ab57-85c6656fc8bd.png)
 
 ## sdEgg
 [⬆️](#nodegroup-previews)
