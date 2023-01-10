@@ -39,6 +39,7 @@ All of the following examples uses the object coordinates as the input vector (T
 - [sdMoon](#sdmoon)
 - [sdNgon](#sdngon)
 - [sdOctogon](#sdoctogon)
+- [sdOneOverX](#sdoneoverx)
 - [sdParabola](#sdparabola)
 - [sdParabolaSegment](#sdparabolasegment)
 - [sdParallelogram](#sdparallelogram)
@@ -273,6 +274,11 @@ Adapted from [Ellipse - distance 2D II](https://www.shadertoy.com/view/4lsXDN) w
 [⬆️](#nodegroup-previews)
 
 ![octogon](https://user-images.githubusercontent.com/830253/163712673-dbf55578-d26b-4d54-8f6a-81562a4ecd4c.jpg)
+
+## sdOneOverX
+[⬆️](#nodegroup-previews)
+
+![oneoverx](https://user-images.githubusercontent.com/830253/211466970-7bd402e1-5f6c-434c-9d18-16bbff2fdd52.png)
 
 ## sdParabola
 [⬆️](#nodegroup-previews)
