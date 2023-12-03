@@ -52,7 +52,7 @@ All of the following examples uses the object coordinates as the input vector (T
 - [sdRoundedBox](#sdroundedbox)
 - [sdRoundedX](#sdroundedx)
 - [sdRoundedCross](#sdroundedcross)
-- [sdRing][#sdring]
+- [sdRing](#sdring)
 - [sdSegment](#sdsegment)
 - [sdSpiral](#sdspiral)
 - [sdSpiralArcs](#sdspiralarcs)
