@@ -26,6 +26,7 @@ All of the following examples uses the object coordinates as the input vector (T
 - [sdCross](#sdcross)
 - [sdCutDisk](#sdcutdisk)
 - [sdCircleWave](#sdcirclewave)
+- [sdDogBone](#sddogbone)
 - [sdEgg](#sdegg)
 - [sdEllipse](#sdellipse)
 - [sdEllipseN](#sdellipsen)
@@ -51,6 +52,7 @@ All of the following examples uses the object coordinates as the input vector (T
 - [sdRoundedBox](#sdroundedbox)
 - [sdRoundedX](#sdroundedx)
 - [sdRoundedCross](#sdroundedcross)
+- [sdRing][#sdring]
 - [sdSegment](#sdsegment)
 - [sdSpiral](#sdspiral)
 - [sdSpiralArcs](#sdspiralarcs)
@@ -64,6 +66,7 @@ All of the following examples uses the object coordinates as the input vector (T
 - [sdTrapezoidY](#sdtrapezoidy)
 - [sdTunnel](#sdtunnel)
 - [sdVesica](#sdvesica)
+- [sdVesicaSegment](#sdvesicasegment)
 - [sdSquareStairs](#sdsquarestairs)
 - [sdStairs](#sdstairs)
 - [sdUnevenCapsule](#sdunevencapsule)
@@ -131,6 +134,7 @@ All of the following examples uses the object coordinates as the input vector (T
 - [opGroove](#opgroove)
 - [opTongue](#optongue)
 - [opUnion](#opunion)
+- [opXor](#opxor)
 
 [UV Operators](#uv-operators)
 - [opUVGrid](#opuvgrid)
@@ -205,6 +209,11 @@ This is the same as subtracting a constant from the vector length node
 [⬆️](#nodegroup-previews)
 
 ![circlewave](https://user-images.githubusercontent.com/830253/193732927-1f23a975-55e5-433e-ab57-85c6656fc8bd.png)
+
+## sdDogBone
+[⬆️](#nodegroup-previews)
+
+![sdDogBone](https://github.com/williamchange/b3dsdf/assets/830253/f66140a7-22e9-4622-bd22-6c8440c45df6)
 
 ## sdEgg
 [⬆️](#nodegroup-previews)
@@ -335,6 +344,12 @@ Adapted from [Ellipse - distance 2D II](https://www.shadertoy.com/view/4lsXDN) w
 
 ![roundedxross](https://user-images.githubusercontent.com/830253/163721880-6006a452-3762-460e-8c17-b8903e94803b.jpg)
 
+## sdRing
+[⬆️](#nodegroup-previews)
+
+![sdRing](https://github.com/williamchange/b3dsdf/assets/830253/78256975-ea57-4e19-b1ed-9a7a8445d322)
+
+
 ## sdSegment
 [⬆️](#nodegroup-previews)
 
@@ -399,6 +414,11 @@ Adapted from [Ellipse - distance 2D II](https://www.shadertoy.com/view/4lsXDN) w
 [⬆️](#nodegroup-previews)
 
 ![vesica](https://user-images.githubusercontent.com/830253/163721893-454bfa51-2032-4e23-a824-5b042650e333.jpg)
+
+## sdVesicaSegment
+[⬆️](#nodegroup-previews)
+
+![vesicasegment](https://github.com/williamchange/b3dsdf/assets/830253/9789c7a4-5520-4b3c-a5ee-ba779a703030)
 
 ## sdSquareStairs
 [⬆️](#nodegroup-previews)
@@ -689,6 +709,11 @@ makes a rune in the 0..1 uv space (Adapted from [Shadertoy](https://www.shaderto
 [⬆️](#nodegroup-previews)
 
 ![union](https://user-images.githubusercontent.com/830253/165149954-1087eac1-ff61-4da4-98ec-d32ce2ab6c44.png)
+
+## opXor
+[⬆️](#nodegroup-previews)
+
+![opxor](https://github.com/williamchange/b3dsdf/assets/830253/997f3171-6051-471d-9379-afe06021e5c3)
 
 # UV Operators
 
